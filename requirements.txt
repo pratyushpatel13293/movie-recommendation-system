@@ -1,0 +1,9 @@
+# Install everything with:  py -m pip install -r requirements.txt
+#
+# Minimum versions are used so pip can pick a compatible, recent set for your
+# Python version. These are the four libraries the project needs.
+
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+streamlit>=1.30
